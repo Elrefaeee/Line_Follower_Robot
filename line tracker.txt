@@ -1,0 +1,11 @@
+//line tracker
+int line_tracker = 7;
+int reading;
+void setup(){
+  Serial.begin(9600);
+  pinMode(line_tracker,INPUT); 
+}
+void loop(){
+  reading = digitalRead(line_tracker);
+  Serial.println(reading);
+}
